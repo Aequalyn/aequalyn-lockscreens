@@ -6,9 +6,12 @@ and can be installed into `/usr/share/sddm/themes/`.
 
 ## Themes
 
+Aequalyn's own login screens (Aequalyn Main and the other Aequalyn ones) ship with Aequalyn
+itself, in `assets/sddm` of the [aequalyn](https://github.com/Aequalyn/aequalyn) repository, and
+every update keeps them current. This pack holds the extra ones.
+
 | Theme | Author | License | Notes |
 |---|---|---|---|
-| Aequalyn | [Aequalyn](https://github.com/Aequalyn) | MIT | The default: the desktop's own login screen |
 | Abstract Dark | Fabio Almeida ([3ximus](https://github.com/3ximus)) | CC-BY-SA | Dark abstract background |
 | Echo | xCaptaiN09 | MIT | macOS Terminal style, frosted glass |
 | Glyph SDDM | xCaptaiN09 | MIT | Nothing Phone aesthetic |
