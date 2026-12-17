@@ -1,4 +1,11 @@
-# Aequalyn Lock Screens
+# Aequalyn Lock Screens (retired)
+
+> **No longer part of Aequalyn.** Since 0.1.0.0 Aequalyn ships only its own ten login screens,
+> in [`assets/sddm`](https://github.com/Aequalyn/aequalyn/tree/main/assets/sddm) of the core
+> ([docs](https://github.com/Aequalyn/aequalyn/blob/main/docs/login-screens.md)). Nothing installs
+> this pack any more. The repository stays as it is because installs from before 0.1.0.0 read it
+> once more on their way to the new version: do not empty or delete it. The themes themselves are
+> best taken from their authors, credited below.
 
 A collection of SDDM (Simple Desktop Display Manager) login themes curated for the
 [Aequalyn](https://github.com/Aequalyn) desktop. Each theme lives in its own folder
@@ -44,7 +51,7 @@ sudo cp -r <theme-folder> /usr/share/sddm/themes/<theme-name>
 ```
 
 Then set it in `/etc/sddm.conf` under `[Theme] Current=<theme-name>`, or use
-the control center's Login screen page (`qs ipc call aequalyn page lockscreens`).
+the Control Center's Login screen page.
 
 ## License
 
