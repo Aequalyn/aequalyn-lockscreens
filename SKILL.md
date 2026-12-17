@@ -5,6 +5,10 @@ description: Curated SDDM lock screen themes for Aequalyn.
 
 # Aequalyn Lock Screens — skill
 
+> Retired: since 0.1.0.0 nothing installs this pack. Keep its files and tag it with every version
+> all the same, because installs from before that version read it once more. Aequalyn's own login
+> screens are in the core, `assets/sddm`.
+
 ## Overview
 
 A collection of SDDM (Simple Desktop Display Manager) login themes curated for the
@@ -79,4 +83,4 @@ known authors (README credits).
 - Aequalyn lockscreens: https://github.com/Aequalyn/aequalyn-lockscreens
 - Aequalyn core: https://github.com/Aequalyn/aequalyn
 - Aequalyn shell: https://github.com/Aequalyn/aequalyn-shell
-- Aequalyn store: https://github.com/Aequalyn/aequalyn-store
+- Aequalyn market: https://github.com/Aequalyn/aequalyn-market
